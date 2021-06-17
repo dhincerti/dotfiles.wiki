@@ -1,3 +1,4 @@
+```
 # Git branch bash completion
 if [ -f ~/.git-completion.bash ]; then
   . ~/.git-completion.bash
@@ -144,3 +145,4 @@ alias lrt='ls -1Fcrt'
 alias dps='docker ps'
 alias dcu='docker-compose up -d'
 alias awslocal='aws --endpoint-url=http://localhost:4566'
+```
