@@ -9,19 +9,22 @@ Quem vai usá-lo?
 Como eles vão usá-lo? Definir as principais características e funcionalidades (features)
 
 
-Quantos usuários existem?
-
-
 Quais são as entradas e saídas do sistema? (inputs e outputs)
 
 
 Quantos dados esperamos manipular?
 
 
-Quantas solicitações por segundo esperamos? Definir a escala (scale)
+Quantos usuários existem?
 
 
-Qual é a taxa de leitura para gravação esperada?
+Distribuidos geograficamente?
+
+
+Quantas solicitações por segundo esperamos ou qual o pico esperado? Definir a escala (scale)
+
+
+Qual é a taxa/relação de leitura vs gravação esperada?
 
 
 Etapa 2: criar um design de alto nível
@@ -41,8 +44,12 @@ Identifique e resolva os gargalos, dadas as restrições. Por exemplo, você pre
 Balanceador de carga
 Escala horizontal
 Cache
+Tratamento de falhas
 Fragmentação do banco de dados
+Assync - mensageria
+CDN (Content delivery network)
 Discuta possíveis soluções e compensações. Tudo é uma troca. Lide com gargalos usando princípios de design de sistema escalável.
+
 
 
 
