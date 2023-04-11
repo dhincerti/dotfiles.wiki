@@ -59,6 +59,7 @@ Discuta possíveis soluções e compensações. Tudo é uma troca. Lide com garg
 Step 5: Perguntas finais
 --------------------------------------------------------
 Ficou faltando algo que você gostaria que eu tivesse dito ou feito?
+
 Alguma coisa dita ou feita, levou você a reconsiderar ou ter dúvidas sobre a minha contratação? Se sim, poderia dizer qual?
 
 
