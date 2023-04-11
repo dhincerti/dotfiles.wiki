@@ -30,7 +30,7 @@ Qual é a taxa/relação de leitura vs gravação esperada?
 Etapa 2: criar um design de alto nível
 --------------------------------------------------------
 Definir componentes e APIs (system interface definition)
-Definir o modelo de dados 
+Definir o modelo de dados  >> Key-Value, Document, Wide-Column, Graph
 
 Step 3: Design core components
 --------------------------------------------------------
@@ -41,16 +41,25 @@ Step 4: Scalar o design
 --------------------------------------------------------
 Identifique e resolva os gargalos, dadas as restrições. Por exemplo, você precisa do seguinte para resolver problemas de escalabilidade?
 
-Balanceador de carga
+
 Escala horizontal
 Cache
 Tratamento de falhas
-Fragmentação do banco de dados
+Fragmentação do banco de dados >> Master-slave, Master-master, Federation, Sharding, Denormalization, SQL Tuning
 Assync - mensageria
-CDN (Content delivery network)
+AWS
+VPC
+Balanceador de carga
+Cloud Front ou CDN (Content delivery network)
+DNS ou Route 53 Domains
 Discuta possíveis soluções e compensações. Tudo é uma troca. Lide com gargalos usando princípios de design de sistema escalável.
 
 
+
+Step 5: Perguntas finais
+--------------------------------------------------------
+Ficou faltando algo que você gostaria que eu tivesse dito ou feito?
+Alguma coisa dita ou feita, levou você a reconsiderar ou ter dúvidas sobre a minha contratação? Se sim, poderia dizer qual?
 
 
 ***
@@ -133,5 +142,5 @@ From: [https://leetcode.com/discuss/career/229177/My-System-Design-Template](htt
 
 
 Outras fontes:
---------------------------------------------------------# 
+-------------------------------------------------------- 
 [system-design-primer](https://github.com/donnemartin/system-design-primer#system-design-topics-start-here)
