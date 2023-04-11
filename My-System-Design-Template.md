@@ -41,18 +41,17 @@ Step 4: Scalar o design
 --------------------------------------------------------
 Identifique e resolva os gargalos, dadas as restrições. Por exemplo, você precisa do seguinte para resolver problemas de escalabilidade?
 
-
-Escala horizontal
-Cache
-Tratamento de falhas
-Fragmentação do banco de dados >> Master-slave, Master-master, Federation, Sharding, Denormalization, SQL Tuning
-Assync - mensageria
-AWS
-VPC
-Balanceador de carga
-Cloud Front ou CDN (Content delivery network)
-DNS ou Route 53 Domains
-Discuta possíveis soluções e compensações. Tudo é uma troca. Lide com gargalos usando princípios de design de sistema escalável.
+* Escala horizontal
+* Cache
+* Tratamento de falhas
+* Fragmentação do banco de dados >> Master-slave, Master-master, Federation, Sharding, Denormalization, SQL Tuning
+* Assync - mensageria
+* AWS
+* VPC
+* Balanceador de carga
+* Cloud Front ou CDN (Content delivery network)
+* DNS ou Route 53 Domains
+* Discuta possíveis soluções e compensações. Tudo é uma troca. Lide com gargalos usando princípios de design de sistema escalável.
 
 
 
